@@ -1,0 +1,6 @@
+# Arquivos temporários e de volumes
+mysql/
+*/node_modules
+.env
+.DS_Store
+*.log
